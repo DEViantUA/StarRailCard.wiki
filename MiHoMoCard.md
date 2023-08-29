@@ -19,7 +19,7 @@
 
 ### Methods:
 
-* creat - Generates character cards.
+* [creat](https://github.com/DEViantUA/StarRailCard/blob/main/documentation/creat.md) - Generates character cards.
 * get_profile - Returns information about users, also can generate a profile card.
 * get_relict - Generates character artifact cards.
 * add_author - Adds the caption of the author of the original custom images.
