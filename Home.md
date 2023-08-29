@@ -8,5 +8,9 @@ ____
 # Full documentation on the StarRailCard module is provided here
 
 
-- About the project and dependencies.
+- About the project and dependencies. 
 - Classes and working with them.
+
+
+
+### About the project and dependencies.
