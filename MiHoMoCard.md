@@ -14,3 +14,12 @@
 * ``background`` - The setting for ``template = 2`` creates a card image with a background. | Type: ``bool`` | Default: ``True``
 * ``template`` - Select a card template. | Type: ``int`` | Default: ``3`` | [More info](https://github.com/DEViantUA/StarRailCard/blob/main/documentation/template.md)
 * ``seeleland`` - Only for some templates, adds statistics from ``seeleland`` website | Type: ``bool`` | Default: ``False``
+
+
+
+### Methods:
+
+* creat - Generates character cards.
+* get_profile - Returns information about users, also can generate a profile card.
+* get_relict - Generates character artifact cards.
+* add_author - Adds the caption of the author of the original custom images.
