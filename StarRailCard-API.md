@@ -64,7 +64,6 @@ def main():
     else:
         print(f"Request failed with status code {response.status_code}")
 
-# Вызываем функцию для выполнения запроса
 main()
 
 ```
@@ -107,31 +106,27 @@ asyncio.run(main())
 </details>
 
 <details>
-<summary>JavaScript</summary>
+<summary>NodeJS</summary>
 
 ``` javascript
-const fetch = require('node-fetch');
+const axios = require('axios');
 
 async function main() {
     const url = "https://honkaistarrailbot.herokuapp.com/api/card";
-    const headers = { 'Content-Type': 'application/json' };
+    const headers = {'Content-Type': 'application/json'};
 
     const data = {
-        "uid": "You_UID",
+        "uid": "YOU_UID",
         "lang": "ua",
         "name": "1208, 1205, 1112",
-        "image": { "1302": "https://i.pximg.net/img-master/img/2023/06/20/16/53/28/109183352_p0_master1200.jpg" }
+        "image": {"1302": "https://i.pximg.net/img-master/img/2023/06/20/16/53/28/109183352_p0_master1200.jpg"}
     };
 
     try {
-        const response = await fetch(url, {
-            method: 'POST',
-            headers: headers,
-            body: JSON.stringify(data)
-        });
+        const response = await axios.post(url, data, {headers});
 
-        if (response.ok) {
-            const responseData = await response.json();
+        if (response.status === 200) {
+            const responseData = response.data;
             if (!responseData.message) {
                 console.log("Request successful");
                 console.log(responseData);
@@ -143,12 +138,12 @@ async function main() {
             console.log(`Request failed with status code ${response.status}`);
         }
     } catch (error) {
-        console.error("Error during request:", error.message);
+        console.error("Error during the request:", error.message);
     }
 }
 
-main();
 
+main();
 
 ```
 </details>
