@@ -10,7 +10,13 @@ https://honkaistarrailbot.herokuapp.com/api/{method}
 ```
 ### Method:
 1. ``card`` - generate character cards.
+```
+https://honkaistarrailbot.herokuapp.com/api/card
+```
 2. ``profile`` - get profile and profile card
+```
+https://honkaistarrailbot.herokuapp.com/api/profile
+```
 
 ### Params:
 
@@ -34,7 +40,7 @@ https://honkaistarrailbot.herokuapp.com/api/{method}
 ``` python
 import requests
 
-def make_request_with_requests():
+def main():
     url = "https://honkaistarrailbot.herokuapp.com/api/card"
     headers = {'Content-Type': 'application/json'}
 
@@ -59,7 +65,90 @@ def make_request_with_requests():
         print(f"Request failed with status code {response.status_code}")
 
 # Вызываем функцию для выполнения запроса
-make_request_with_requests()
+main()
+
+```
+</details>
+
+<details>
+<summary>Python AioHttp</summary>
+
+``` python
+import aiohttp
+import asyncio
+
+async def main():
+    url = "https://honkaistarrailbot.herokuapp.com/api/card"
+    headers = {'Content-Type': 'application/json'}
+
+    data = {
+        "uid": "You_UID",
+        "lang": "ua",
+        "name": "1208, 1205, 1112",
+        "image": {"1302": "https://i.pximg.net/img-master/img/2023/06/20/16/53/28/109183352_p0_master1200.jpg"}
+    }
+
+    async with aiohttp.ClientSession() as session:
+        async with session.post(url, json=data, headers=headers) as response:
+            if response.status == 200:
+                data = await response.json()
+                if data.get("message") is None:
+                    print("Request successful")
+                    print(data)
+                else:
+                    print("Request failed")
+                    print(data.get("message"))
+            else:
+                print(f"Request failed with status code {response.status}")
+
+asyncio.run(main())
+
+```
+</details>
+
+<details>
+<summary>JavaScript</summary>
+
+``` javascript
+const fetch = require('node-fetch');
+
+async function main() {
+    const url = "https://honkaistarrailbot.herokuapp.com/api/card";
+    const headers = { 'Content-Type': 'application/json' };
+
+    const data = {
+        "uid": "You_UID",
+        "lang": "ua",
+        "name": "1208, 1205, 1112",
+        "image": { "1302": "https://i.pximg.net/img-master/img/2023/06/20/16/53/28/109183352_p0_master1200.jpg" }
+    };
+
+    try {
+        const response = await fetch(url, {
+            method: 'POST',
+            headers: headers,
+            body: JSON.stringify(data)
+        });
+
+        if (response.ok) {
+            const responseData = await response.json();
+            if (!responseData.message) {
+                console.log("Request successful");
+                console.log(responseData);
+            } else {
+                console.log("Request failed");
+                console.log(responseData.message);
+            }
+        } else {
+            console.log(`Request failed with status code ${response.status}`);
+        }
+    } catch (error) {
+        console.error("Error during request:", error.message);
+    }
+}
+
+main();
+
 
 ```
 </details>
