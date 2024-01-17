@@ -106,7 +106,7 @@ asyncio.run(main())
 </details>
 
 <details>
-<summary>NodeJS</summary>
+<summary>NodeJS/JavaScript</summary>
 
 ``` javascript
 const axios = require('axios');
@@ -141,7 +141,6 @@ async function main() {
         console.error("Error during the request:", error.message);
     }
 }
-
 
 main();
 
