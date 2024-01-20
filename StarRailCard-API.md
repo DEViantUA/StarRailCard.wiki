@@ -18,6 +18,21 @@ https://honkaistarrailbot.herokuapp.com/api/card
 https://honkaistarrailbot.herokuapp.com/api/profile
 ```
 
+## Additional path:
+```
+https://honkaistarrailbot.herokuapp.com/{method}
+```
+
+### Method:
+1. ``get_profile`` - Will create/update data and return a link to the player's profile,
+```
+https://honkaistarrailbot.herokuapp.com/get_profile
+```
+2. ``profile`` - Link to user profile as a website. (Can be generated via the ``get_profile`` method)
+```
+https://honkaistarrailbot.herokuapp.com/profile/{UID}
+```
+
 ### Params:
 
 1. **Method** ``card``:
@@ -31,6 +46,13 @@ https://honkaistarrailbot.herokuapp.com/api/profile
 2. **Method** ``profile``:
     * ``uid`` - UID of the player in the game.
     * ``lang`` - Language in which to generate cards.
+
+3. **Method** ``get_profile``:
+    * ``uid`` - UID of the player in the game.
+    * ``lang`` - Language in which to generate cards.
+    * ``template`` - Card design, only **2**,**3** and **4** available.
+    * ``image`` - Dictionary with custom images, where the key is the character ID, and the value is a link to the image. (If you use a ``GET`` request, then it should be wrapped in a string)
+
 ***
 ### Examples:
 
