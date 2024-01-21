@@ -6,31 +6,31 @@
 
 ### Main path:
 ```
-https://honkaistarrailbot.herokuapp.com/api/{method}
+https://web-production-5663.up.railway.app/api/{method}
 ```
 ### Method:
 1. ``card`` - generate character cards.
 ```
-https://honkaistarrailbot.herokuapp.com/api/card
+https://web-production-5663.up.railway.app/api/card
 ```
 2. ``profile`` - get profile and profile card
 ```
-https://honkaistarrailbot.herokuapp.com/api/profile
+https://web-production-5663.up.railway.app/api/profile
 ```
 
 ## Additional path:
 ```
-https://honkaistarrailbot.herokuapp.com/{method}
+https://web-production-5663.up.railway.app/{method}
 ```
 
 ### Method:
 1. ``get_profile`` - Will create/update data and return a link to the player's profile,
 ```
-https://honkaistarrailbot.herokuapp.com/get_profile
+https://web-production-5663.up.railway.app/get_profile
 ```
 2. ``profile`` - Link to user profile as a website. (Can be generated via the ``get_profile`` method)
 ```
-https://honkaistarrailbot.herokuapp.com/profile/{UID}
+https://web-production-5663.up.railway.app/profile/{UID}
 ```
 
 ### Params:
@@ -63,7 +63,7 @@ https://honkaistarrailbot.herokuapp.com/profile/{UID}
 import requests
 
 def main():
-    url = "https://honkaistarrailbot.herokuapp.com/api/card"
+    url = "https://web-production-5663.up.railway.app/api/card"
     headers = {'Content-Type': 'application/json'}
 
     data = {
@@ -99,7 +99,7 @@ import aiohttp
 import asyncio
 
 async def main():
-    url = "https://honkaistarrailbot.herokuapp.com/api/card"
+    url = "https://web-production-5663.up.railway.app/api/card"
     headers = {'Content-Type': 'application/json'}
 
     data = {
@@ -134,7 +134,7 @@ asyncio.run(main())
 const axios = require('axios');
 
 async function main() {
-    const url = "https://honkaistarrailbot.herokuapp.com/api/card";
+    const url = "https://web-production-5663.up.railway.app/api/card";
     const headers = {'Content-Type': 'application/json'};
 
     const data = {
@@ -182,7 +182,7 @@ class Program
 {
     static async Task Main()
     {
-        string url = "https://honkaistarrailbot.herokuapp.com/api/card";
+        string url = "https://web-production-5663.up.railway.app/api/card";
         string json = @"{
             ""uid"": ""Your_UID"",
             ""lang"": ""ua"",
