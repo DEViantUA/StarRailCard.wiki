@@ -10,4 +10,4 @@
 * ``save`` - Save Generated Cards | Type: ``bool`` | **Doesn't work for animated ones**
 * ``asset_save`` - Save Assets to Device | Type: ``bool``
 * ``remove_logo`` - Remove GitHub logo from cards | Type: ``bool``
-* cashe - Set Cache Settings | Type: ``dict`` | [Example](http://github.com)
+* ``cashe`` - Set Cache Settings | Type: ``dict`` | [Example](http://github.com)
