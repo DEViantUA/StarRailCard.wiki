@@ -37,7 +37,7 @@
 ## Functions:
 * ``set_lang()`` - Function for generating character cards. | [Example](http://github.com)
 ### Argument:
-*``lang`` - The language in which the data will be acquired. | Type: ``str`` | [Languages Supported](http://github.com)
+* ``lang`` - The language in which the data will be acquired. | Type: ``str`` | [Languages Supported](http://github.com)
 
 ## Functions:
 * ``set_user_font()`` - Will install a custom font. | [Example](http://github.com)
