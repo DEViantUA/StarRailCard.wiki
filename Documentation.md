@@ -22,7 +22,7 @@
 * ``force_update`` - Forced update of user data. | Type: ``bool`` | **Defaults: ``False``**
 
 ## Functions: creat
-* ``creat()`` - Function for generating character cards. | [Example](http://github.com)
+* ``creat()`` - Function for generating character cards. | [Example](https://github.com/DEViantUA/StarRailCard/blob/main/Examples/creat.py)
 ### Argument:
 * ``uid`` - UID of the user in the game | Type: ``int``
 * ``style`` - Card style. | Type: ``int`` | **Defaults: ``1``**
