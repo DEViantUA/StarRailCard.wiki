@@ -3,14 +3,14 @@
 
 ### Argument:
 * ``lang`` - The language in which the data will be acquired. | Type: ``str`` | [Languages Supported](https://github.com/DEViantUA/StarRailCard/wiki/Languages-Supported)
-* ``character_art`` - Transfer artwork to be displayed on cards. | Type: ``dict`` | [Example](http://github.com)
-* ``character_id`` - List of character ids to be obtained | Type: ``str`` | [Example](http://github.com)
+* ``character_art`` - Transfer artwork to be displayed on cards. | Type: ``dict`` | [Example](https://github.com/DEViantUA/StarRailCard/blob/main/Examples/character_art.py)
+* ``character_id`` - List of character ids to be obtained | Type: ``str`` | [Example](https://github.com/DEViantUA/StarRailCard/blob/main/Examples/character_id.py)
 * ``seeleland`` - Add information from the Seeleland website | Type: ``bool``
-* ``user_font`` - Set Custom Font | Type: ``str`` | [Example](http://github.com)
+* ``user_font`` - Set Custom Font | Type: ``str`` | [Example](https://github.com/DEViantUA/StarRailCard/blob/main/Examples/user_font.py)
 * ``save`` - Save Generated Cards | Type: ``bool`` | **Doesn't work for animated ones**
 * ``asset_save`` - Save Assets to Device | Type: ``bool``
 * ``remove_logo`` - Remove GitHub logo from cards | Type: ``bool``
-* ``cashe`` - Set Cache Settings | Type: ``dict`` | [Example](http://github.com)
+* ``cashe`` - Set Cache Settings | Type: ``dict`` | [Example](https://github.com/DEViantUA/StarRailCard/blob/main/Examples/cashe.py)
 
 ## Functions: creat_profile
 * ``creat_profile()`` - Function for generating a user profile card. | [Example](http://github.com)
