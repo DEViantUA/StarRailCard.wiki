@@ -1,5 +1,5 @@
 ## Main class:
-``Card()`` - The main class for generating character and profile cards. | [Example](http://github.com)
+``Card()`` - The main class for generating character and profile cards. | [Example](https://github.com/DEViantUA/StarRailCard/blob/main/Examples/Card.py)
 
 ### Argument:
 * ``lang`` - The language in which the data will be acquired. | Type: ``str`` | [Languages Supported](http://github.com)
