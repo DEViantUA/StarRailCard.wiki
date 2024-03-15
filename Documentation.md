@@ -2,7 +2,7 @@
 ``Card()`` - The main class for generating character and profile cards. | [Example](https://github.com/DEViantUA/StarRailCard/blob/main/Examples/Card.py)
 
 ### Argument:
-* ``lang`` - The language in which the data will be acquired. | Type: ``str`` | [Languages Supported](http://github.com)
+* ``lang`` - The language in which the data will be acquired. | Type: ``str`` | [Languages Supported](https://github.com/DEViantUA/StarRailCard/wiki/Languages-Supported)
 * ``character_art`` - Transfer artwork to be displayed on cards. | Type: ``dict`` | [Example](http://github.com)
 * ``character_id`` - List of character ids to be obtained | Type: ``str`` | [Example](http://github.com)
 * ``seeleland`` - Add information from the Seeleland website | Type: ``bool``
@@ -37,7 +37,7 @@
 ## Functions: set_lang
 * ``set_lang()`` - Function for generating character cards. | [Example](http://github.com)
 ### Argument:
-* ``lang`` - The language in which the data will be acquired. | Type: ``str`` | [Languages Supported](http://github.com)
+* ``lang`` - The language in which the data will be acquired. | Type: ``str`` | [Languages Supported](https://github.com/DEViantUA/StarRailCard/wiki/Languages-Supported)
 
 ## Functions: set_user_font
 * ``set_user_font()`` - Will install a custom font. | [Example](http://github.com)
