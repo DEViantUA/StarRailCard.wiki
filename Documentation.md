@@ -1,5 +1,5 @@
 ## Main class:
-``Card()`` - The main class for generating character and profile cards. 
+``Card()`` - The main class for generating character and profile cards. | [Example](http://github.com)
 
 ### Argument:
 * ``lang`` - The language in which the data will be acquired. | Type: ``str`` | [Languages Supported](http://github.com)
@@ -11,3 +11,35 @@
 * ``asset_save`` - Save Assets to Device | Type: ``bool``
 * ``remove_logo`` - Remove GitHub logo from cards | Type: ``bool``
 * ``cashe`` - Set Cache Settings | Type: ``dict`` | [Example](http://github.com)
+
+## Functions:
+* ``creat_profile()`` - Function for generating a user profile card. | [Example](http://github.com)
+### Argument:
+* ``uid`` - UID of the user in the game | Type: ``int``
+* ``style`` - Card style. | Type: ``int`` | **Defaults: ``1``**
+* ``hide_uid`` - Hide UID. | Type: ``bool`` | **Defaults: ``False``**
+* ``background`` - Link to custom card background. | Type: ``str`` | [Example](http://github.com)
+* ``force_update`` - Forced update of user data. | Type: ``bool`` | **Defaults: ``False``**
+
+## Functions:
+* ``creat()`` - Function for generating character cards. | [Example](http://github.com)
+### Argument:
+* ``uid`` - UID of the user in the game | Type: ``int``
+* ``style`` - Card style. | Type: ``int`` | **Defaults: ``1``**
+* ``hide_uid`` - Hide UID. | Type: ``bool`` | **Defaults: ``False``**
+* ``force_update`` - Forced update of user data. | Type: ``bool`` | **Defaults: ``False``**
+
+------
+
+> [!NOTE]  
+> Subsequent functions must be called before the main functions: ``creat()`` and ``creat_profile``
+
+## Functions:
+* ``set_lang()`` - Function for generating character cards. | [Example](http://github.com)
+### Argument:
+* * ``lang`` - The language in which the data will be acquired. | Type: ``str`` | [Languages Supported](http://github.com)
+
+## Functions:
+* ``set_user_font()`` - Will install a custom font. | [Example](http://github.com)
+### Argument:
+* * ``user_font`` - Font path or font name. | Type: ``str``
