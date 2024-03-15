@@ -12,7 +12,7 @@
 * ``remove_logo`` - Remove GitHub logo from cards | Type: ``bool``
 * ``cashe`` - Set Cache Settings | Type: ``dict`` | [Example](http://github.com)
 
-## Functions:
+## Functions: creat_profile
 * ``creat_profile()`` - Function for generating a user profile card. | [Example](http://github.com)
 ### Argument:
 * ``uid`` - UID of the user in the game | Type: ``int``
@@ -21,7 +21,7 @@
 * ``background`` - Link to custom card background. | Type: ``str`` | [Example](http://github.com)
 * ``force_update`` - Forced update of user data. | Type: ``bool`` | **Defaults: ``False``**
 
-## Functions:
+## Functions: creat
 * ``creat()`` - Function for generating character cards. | [Example](http://github.com)
 ### Argument:
 * ``uid`` - UID of the user in the game | Type: ``int``
@@ -34,12 +34,12 @@
 > [!NOTE]  
 > Subsequent functions must be called before the main functions: ``creat()`` and ``creat_profile``
 
-## Functions:
+## Functions: set_lang
 * ``set_lang()`` - Function for generating character cards. | [Example](http://github.com)
 ### Argument:
 * ``lang`` - The language in which the data will be acquired. | Type: ``str`` | [Languages Supported](http://github.com)
 
-## Functions:
+## Functions: set_user_font
 * ``set_user_font()`` - Will install a custom font. | [Example](http://github.com)
 ### Argument:
 * ``user_font`` - Font path or font name. | Type: ``str``
