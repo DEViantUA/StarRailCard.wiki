@@ -32,14 +32,14 @@
 ------
 
 > [!NOTE]  
-> Subsequent functions must be called before the main functions: ``creat()`` and ``creat_profile``
+> Subsequent functions must be called before the main functions: ``creat()`` and ``creat_profile()``
 
 ## Functions: set_lang
-* ``set_lang()`` - Function for generating character cards. | [Example](http://github.com)
+* ``set_lang()`` - Function for generating character cards. | [Example](https://github.com/DEViantUA/StarRailCard/blob/main/Examples/set_lang.py)
 ### Argument:
 * ``lang`` - The language in which the data will be acquired. | Type: ``str`` | [Languages Supported](https://github.com/DEViantUA/StarRailCard/wiki/Languages-Supported)
 
 ## Functions: set_user_font
-* ``set_user_font()`` - Will install a custom font. | [Example](http://github.com)
+* ``set_user_font()`` - Will install a custom font. | [Example](https://github.com/DEViantUA/StarRailCard/blob/main/Examples/set_user_font.py)
 ### Argument:
 * ``user_font`` - Font path or font name. | Type: ``str``
