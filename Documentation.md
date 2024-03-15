@@ -13,12 +13,12 @@
 * ``cashe`` - Set Cache Settings | Type: ``dict`` | [Example](https://github.com/DEViantUA/StarRailCard/blob/main/Examples/cashe.py)
 
 ## Functions: creat_profile
-* ``creat_profile()`` - Function for generating a user profile card. | [Example](http://github.com)
+* ``creat_profile()`` - Function for generating a user profile card. | [Example](https://github.com/DEViantUA/StarRailCard/blob/main/Examples/creat_profile.py)
 ### Argument:
 * ``uid`` - UID of the user in the game | Type: ``int``
 * ``style`` - Card style. | Type: ``int`` | **Defaults: ``1``**
 * ``hide_uid`` - Hide UID. | Type: ``bool`` | **Defaults: ``False``**
-* ``background`` - Link to custom card background. | Type: ``str`` | [Example](http://github.com)
+* ``background`` - Link to custom card background. | Type: ``str`` | [Example](https://github.com/DEViantUA/StarRailCard/blob/main/Examples/creat_profile_background.py)
 * ``force_update`` - Forced update of user data. | Type: ``bool`` | **Defaults: ``False``**
 
 ## Functions: creat
