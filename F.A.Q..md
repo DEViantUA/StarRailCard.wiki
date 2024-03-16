@@ -11,3 +11,12 @@
 * ``format`` - ``gif`` or ``webp`` | Type: ``str`` | Default: `gif`
 * ``name_file`` - Name of the saved file. | Type: ``str`` | Default: `None`
 * ``resize`` - Reduce card size. | Type: ``tuple`` | Default: `None`
+
+# Q: How do I display the card?
+> You can use the ``show()`` method on the Pillow image itself, or you can use the ``show()`` method on the card model | [Example](https://github.com/DEViantUA/StarRailCard/blob/main/Examples/show.py)
+
+# Q: How to get information about a character on a card?
+> Use the `get_info()` model function | [Example](https://github.com/DEViantUA/StarRailCard/blob/main/Examples/show.py)
+
+### Argument:
+* ``lang`` - The language in which the data will be acquired. | Type: ``str`` | [Languages Supported](https://github.com/DEViantUA/StarRailCard/wiki/Languages-Supported)
