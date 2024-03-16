@@ -20,3 +20,9 @@
 
 ### Argument:
 * ``lang`` - The language in which the data will be acquired. | Type: ``str`` | [Languages Supported](https://github.com/DEViantUA/StarRailCard/wiki/Languages-Supported)
+
+# Q: How to get the id and name of the characters or the Name of the character and his id in the form of a dictionary?
+> After generation use the function: ``get_charter()`` | [Example](https://github.com/DEViantUA/StarRailCard/blob/main/Examples/get_charter.py)
+### Argument:
+* ``setting`` - Will return only the data you specified in the ``Card()`` class | Type: ``bool`` | Default: `None`
+* ``name`` - Will return a dictionary where the key is names | Type: ``bool`` | Default: `None`
