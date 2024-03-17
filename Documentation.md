@@ -46,11 +46,21 @@
 
 
 ## Utils function:
+> [!NOTE]
+> Additional functions will be provided here to help with development.
 
 ## Function: get_link_image
 * ``get_link_image()`` - Allows you to save the user's image to the server and access it via a link | [Example](https://github.com/DEViantUA/StarRailCard/blob/main/Examples/get_link_image.py)
 ### Argument:
 * ``img`` - Link to image or image in format: ``base64`` | Type: ``str``
-* ``api_key`` - The API key was obtained here: https://api.imgbb.com/ | Defaults: None.
+* ``api_key`` - The API key was obtained here: https://api.imgbb.com/ | Defaults: ``None``.
 
+## Function: is_valid_image
+* ``is_valid_image()`` - Check the image from the link or not | [Example](https://github.com/DEViantUA/StarRailCard/blob/main/Examples/is_valid_image.py)
+### Argument:
+* ``url`` - Link to image | Type: ``str``
+* ``session`` -  aiohttp or other session. | Type: ``session`` | Defaults: ``None``.
+* ``allow_redirects`` - Allow redirection. | Type: ``bool`` | Defaults: ``True``.
+> [!IMPORTANT]  
+> This function also accepts other parameters related to requests.
 
