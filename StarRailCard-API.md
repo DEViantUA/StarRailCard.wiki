@@ -1,6 +1,14 @@
+* [Documentation](https://github.com/DEViantUA/StarRailCard/wiki/Documentation)
+* [View cards](https://github.com/DEViantUA/StarRailCard/wiki/View-cards)
+* **API**
+* [Languages-Supported](https://github.com/DEViantUA/StarRailCard/wiki/Languages-Supported)
+* [F.A.Q.](https://github.com/DEViantUA/StarRailCard/wiki/F.A.Q.)
+* [PyPi](https://pypi.org/project/starrailcard/)
+* [Telegram](https://t.me/enkacardchat)
+* [Patreon](https://www.patreon.com/deviantapi)
+
+
 ## API Usage Documentation:
-
-
 > [!NOTE]
 > The API is currently free and I do not promise its stable operation.<br>If you want to support API development, go here: **https://www.patreon.com/deviantapi**
 
