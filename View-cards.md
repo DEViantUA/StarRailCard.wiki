@@ -40,6 +40,9 @@
 [4]: https://raw.githubusercontent.com/DEViantUA/StarRailCard/main/Examples/image/1205_18_03_2024%2001_08.png
 </details>
 
+[![Animation][51]][51]
+
+[51]: https://raw.githubusercontent.com/DEViantUA/StarRailCard/main/Examples/image/1302_5_2.webp
 ---
 
 
