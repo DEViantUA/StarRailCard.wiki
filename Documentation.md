@@ -6,6 +6,7 @@
 * [PyPi](https://pypi.org/project/starrailcard/)
 * [Telegram](https://t.me/enkacardchat)
 * [Patreon](https://www.patreon.com/deviantapi)
+* [GitHub](https://github.com/DEViantUA/StarRailCard)
 
 
 ## Main class:
