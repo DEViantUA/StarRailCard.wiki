@@ -7,3 +7,44 @@
 * [Telegram](https://t.me/enkacardchat)
 * [Patreon](https://www.patreon.com/deviantapi)
 * [GitHub](https://github.com/DEViantUA/StarRailCard)
+
+
+### Sample Result Card:
+
+<details>
+<summary>1 template</summary>
+ 
+[![Adaptation][1]][1]
+ 
+[1]: https://raw.githubusercontent.com/DEViantUA/StarRailCard/main/Examples/image/1302_18_03_2024%2001_07.png
+
+[![Without Adaptation][2]][2]
+ 
+[2]: https://raw.githubusercontent.com/DEViantUA/StarRailCard/main/Examples/image/1112_18_03_2024%2001_07.png
+</details>
+
+<details>
+<summary>2 template</summary>
+ 
+[![Adaptation][3]][3]
+ 
+[3]: https://raw.githubusercontent.com/DEViantUA/StarRailCard/main/Examples/image/1302_18_03_2024%2001_08.png
+
+[![Without Adaptation][4]][4]
+ 
+[4]: https://raw.githubusercontent.com/DEViantUA/StarRailCard/main/Examples/image/1205_18_03_2024%2001_08.png
+</details>
+
+---
+
+
+
+### Sample Result Profile Card:
+
+<details>
+<summary>1 template</summary>
+ 
+[![Adaptation][10]][10]
+ 
+[10]: https://raw.githubusercontent.com/DEViantUA/StarRailCard/main/Examples/image/profile_18_03_2024%2001_08.png
+</details>
