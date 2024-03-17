@@ -1,16 +1,9 @@
-<p align="center">
- <img src="https://raw.githubusercontent.com/DEViantUA/StarRailCard/main/StarRailCardM.png" alt="Баннер"/>
-</p>
-
-____
-
-
-# Full documentation on the StarRailCard module is provided here
-
-
-- About the project and dependencies. 
-- Classes and working with them.
-
-
-
-### About the project and dependencies.
+* [Documentation](https://github.com/DEViantUA/StarRailCard/wiki/Documentation)
+* [View cards](https://github.com/DEViantUA/StarRailCard/wiki/View-cards)
+* [API](https://github.com/DEViantUA/StarRailCard/wiki/StarRailCard-API)
+* [Languages-Supported](https://github.com/DEViantUA/StarRailCard/wiki/Languages-Supported)
+* [F.A.Q.](https://github.com/DEViantUA/StarRailCard/wiki/F.A.Q.)
+* [PyPi](https://pypi.org/project/starrailcard/)
+* [Telegram](https://t.me/enkacardchat)
+* [Patreon](https://www.patreon.com/deviantapi)
+* [GitHub](https://github.com/DEViantUA/StarRailCard)
