@@ -1,3 +1,13 @@
+* **Documentation**
+* [View cards](https://github.com/DEViantUA/StarRailCard/wiki/View-cards)
+* [API](https://github.com/DEViantUA/StarRailCard/wiki/StarRailCard-API)
+* [Languages-Supported](https://github.com/DEViantUA/StarRailCard/wiki/Languages-Supported)
+* [F.A.Q.](https://github.com/DEViantUA/StarRailCard/wiki/F.A.Q.)
+* [PyPi](https://pypi.org/project/starrailcard/)
+* [Telegram](https://t.me/enkacardchat)
+* [Patreon](https://www.patreon.com/deviantapi)
+
+
 ## Main class:
 ``Card()`` - The main class for generating character and profile cards. | [Example](https://github.com/DEViantUA/StarRailCard/blob/main/Examples/Card.py)
 
