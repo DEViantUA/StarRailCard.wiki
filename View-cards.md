@@ -21,6 +21,11 @@
 [![Without Adaptation][2]][2]
  
 [2]: https://raw.githubusercontent.com/DEViantUA/StarRailCard/main/Examples/image/1112_18_03_2024%2001_07.png
+
+
+[![Animation][50]][50]
+
+[50]: https://raw.githubusercontent.com/DEViantUA/StarRailCard/main/Examples/image/1302_5.webp
 </details>
 
 <details>
