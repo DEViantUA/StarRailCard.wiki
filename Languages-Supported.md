@@ -1,3 +1,13 @@
+* [Documentation](https://github.com/DEViantUA/StarRailCard/wiki/Documentation)
+* [View cards](https://github.com/DEViantUA/StarRailCard/wiki/View-cards)
+* [API](https://github.com/DEViantUA/StarRailCard/wiki/StarRailCard-API)
+* **Languages-Supported**
+* [F.A.Q.](https://github.com/DEViantUA/StarRailCard/wiki/F.A.Q.)
+* [PyPi](https://pypi.org/project/starrailcard/)
+* [Telegram](https://t.me/enkacardchat)
+* [Patreon](https://www.patreon.com/deviantapi)
+
+
 | Languege    |  Code   | Languege    |  Code   | Languege    |  Code   |
 |-------------|---------|-------------|---------|-------------|---------|
 |  English    |     en  |  Українська |     ua  |  Chinese    |    chs  |
