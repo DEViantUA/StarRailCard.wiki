@@ -43,3 +43,14 @@
 * ``set_user_font()`` - Will install a custom font. | [Example](https://github.com/DEViantUA/StarRailCard/blob/main/Examples/set_user_font.py)
 ### Argument:
 * ``user_font`` - Font path or font name. | Type: ``str``
+
+
+## Utils function:
+
+## Function: get_link_image
+* ``get_link_image()`` - Allows you to save the user's image to the server and access it via a link | [Example](https://github.com/DEViantUA/StarRailCard/blob/main/Examples/get_link_image.py)
+### Argument:
+* ``img`` - Link to image or image in format: ``base64`` | Type: ``str``
+* ``api_key`` - The API key was obtained here: https://api.imgbb.com/ | Defaults: None.
+
+
