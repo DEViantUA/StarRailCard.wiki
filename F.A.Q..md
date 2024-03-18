@@ -35,3 +35,11 @@
 ### Argument:
 * ``setting`` - Will return only the data you specified in the ``Card()`` class | Type: ``bool`` | Default: `None`
 * ``name`` - Will return a dictionary where the key is names | Type: ``bool`` | Default: `None`
+
+# Q: How do I get a list of characters, from characters by name, character name by id?
+> To do this, use the ``get_name()`` or ``get_character_id()`` functions.
+### Argument: 
+
+* `name`  - Used for function: ``get_character_id()`` Allows you to get a character ID by his name | Default: `None`
+* `characrer_id` - Used for function: ``get_name()`` Allows you to get a character name by his id | Default: `None`
+* `lang` - Language in which the data is received | [Languages-Supported](https://github.com/DEViantUA/StarRailCard/wiki/Languages-Supported)
