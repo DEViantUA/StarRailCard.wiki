@@ -27,6 +27,9 @@
 * ``user_agent`` - Custom User-Agent | Type: ``str``
 * ``proxy`` - Proxy as a string | Type: ``str``
 
+> [!WARNING]  
+> Parameter: ``boost_speed`` can fill your device's memory.
+
 ## Functions: creat_profile
 * ``creat_profile()`` - Function for generating a user profile card. | [Example](https://github.com/DEViantUA/StarRailCard/blob/main/Examples/creat_profile.py)
 ### Argument:
