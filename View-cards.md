@@ -46,6 +46,20 @@
 
 </details>
 
+
+
+<details>
+<summary>3 template</summary>
+ 
+[![Adaptation][30]][30]
+ 
+[30]: https://raw.githubusercontent.com/DEViantUA/StarRailCard/main/documentation/a-30.png
+
+[![Without Adaptation][31]][31]
+ 
+[31]: https://raw.githubusercontent.com/DEViantUA/StarRailCard/main/documentation/a-31.png
+</details>
+
 ---
 
 
