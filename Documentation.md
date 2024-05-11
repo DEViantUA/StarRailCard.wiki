@@ -30,8 +30,8 @@
 > [!WARNING]  
 > Parameter: ``boost_speed`` can fill your device's memory.
 
-## Functions: creat_profile
-* ``creat_profile()`` - Function for generating a user profile card. | [Example](https://github.com/DEViantUA/StarRailCard/blob/main/Examples/creat_profile.py)
+## Functions: create_profile
+* ``create_profile()`` - Function for generating a user profile card. | [Example](https://github.com/DEViantUA/StarRailCard/blob/main/Examples/create_profile.py)
 ### Argument:
 * ``uid`` - UID of the user in the game | Type: ``int``
 * ``style`` - Card style. | Type: ``int`` | **Defaults: ``1``**
@@ -39,8 +39,8 @@
 * ``background`` - Link to custom card background. | Type: ``str`` | [Example](https://github.com/DEViantUA/StarRailCard/blob/main/Examples/creat_profile_background.py)
 * ``force_update`` - Forced update of user data. | Type: ``bool`` | **Defaults: ``False``**
 
-## Functions: creat
-* ``creat()`` - Function for generating character cards. | [Example](https://github.com/DEViantUA/StarRailCard/blob/main/Examples/creat.py)
+## Functions: create
+* ``create()`` - Function for generating character cards. | [Example](https://github.com/DEViantUA/StarRailCard/blob/main/Examples/creat.py)
 ### Argument:
 * ``uid`` - UID of the user in the game | Type: ``int``
 * ``style`` - Card style. | Type: ``int`` | **Defaults: ``1``**
@@ -50,7 +50,7 @@
 ------
 
 > [!NOTE]  
-> Subsequent functions must be called before the main functions: ``creat()`` and ``creat_profile()``
+> Subsequent functions must be called before the main functions: ``create()`` and ``create_profile()``
 
 ## Functions: set_lang
 * ``set_lang()`` - Function for generating character cards. | [Example](https://github.com/DEViantUA/StarRailCard/blob/main/Examples/set_lang.py)
