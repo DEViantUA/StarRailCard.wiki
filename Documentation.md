@@ -27,6 +27,7 @@
 * ``api_data`` - Pass your data received via: api.ApiMiHoMo | Type: ``MiHoMoApi`` | [Example](https://github.com/DEViantUA/StarRailCard/blob/main/Examples/api_data.py)
 * ``user_agent`` - Custom User-Agent | Type: ``str``
 * ``proxy`` - Proxy as a string | Type: ``str``
+* ``color`` - Set a custom color for a character | Type: ``dict`` | [Example](https://github.com/DEViantUA/StarRailCard/blob/main/Examples/color.py)
 
 > [!WARNING]  
 > Parameter: ``boost_speed`` can fill your device's memory.
