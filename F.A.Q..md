@@ -43,3 +43,17 @@
 * `name`  - Used for function: ``get_character_id()`` Allows you to get a character ID by his name | Default: `None`
 * `characrer_id` - Used for function: ``get_name()`` Allows you to get a character name by his id | Default: `None`
 * `lang` - Language in which the data is received | [Languages-Supported](https://github.com/DEViantUA/StarRailCard/wiki/Languages-Supported)
+
+
+# Q: How to update EnkaNertwork assets?
+> Use the following code:
+
+```python
+import asyncio
+from starrailcard.src.api import enka
+
+async def main():
+    await enka.ApiEnkaNetwork().update_assets() #update_assets - Accepts a lang argument to load only a specific language, leave empty if you want to load all languages
+
+asyncio.run(main())
+```
