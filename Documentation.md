@@ -22,6 +22,7 @@
 * ``asset_save`` - Save Assets to Device | Type: ``bool``
 * ``boost_speed`` - Loads character assets. | Type: ``bool`` | **Fills up the device memory**
 * ``remove_logo`` - Remove GitHub logo from cards | Type: ``bool``
+* ``enka``  - Use EnkaNetwork API | Type: ``bool`` | MiHoMo API is used by default.
 * ``cashe`` - Set Cache Settings | Type: ``dict`` | [Example](https://github.com/DEViantUA/StarRailCard/blob/main/Examples/cashe.py)
 * ``api_data`` - Pass your data received via: api.ApiMiHoMo | Type: ``MiHoMoApi`` | [Example](https://github.com/DEViantUA/StarRailCard/blob/main/Examples/api_data.py)
 * ``user_agent`` - Custom User-Agent | Type: ``str``
